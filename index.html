@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BillMyBro - Petty Invoicing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Space Grotesk', 'sans-serif'],
+              body: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+              mono: ['Courier Prime', 'monospace'],
+            },
+            colors: {
+              brand: {
+                50: '#f0f9ff',
+                500: '#0ea5e9',
+                900: '#0c4a6e',
+              },
+              neo: {
+                yellow: '#FFDE00',
+                pink: '#FF90E8',
+                lime: '#CCFF00',
+                cyan: '#00FFFF',
+                black: '#000000',
+                white: '#FFFFFF',
+              }
+            },
+            boxShadow: {
+              'neo': '4px 4px 0px 0px #000000',
+              'neo-sm': '2px 2px 0px 0px #000000',
+              'neo-lg': '8px 8px 0px 0px #000000',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f3f4f6;
+        background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #000;
+        border: 1px solid black;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #333;
+      }
+      .neo-input {
+        /* Explicitly force white background and black text to override any system dark mode defaults */
+        @apply w-full p-3 bg-white text-black border-2 border-black shadow-neo focus:shadow-none focus:translate-x-[2px] focus:translate-y-[2px] transition-all outline-none font-bold placeholder:text-slate-400 placeholder:font-normal;
+        background-color: #ffffff !important;
+        color: #000000 !important;
+      }
+      .neo-btn {
+        @apply border-2 border-black shadow-neo active:shadow-none active:translate-x-[4px] active:translate-y-[4px] transition-all font-bold uppercase tracking-wide;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="text-slate-900">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
